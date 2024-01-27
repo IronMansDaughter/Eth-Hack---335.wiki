@@ -4,12 +4,6 @@
 
 Target Selected: mirabellesbakery.com
 
-**Netcraft Reports**
-
-Shop.mirabellesbakery.com Report
-
-[www.mirabellesbakery.com](http://www.mirabellesbakery.com/): ext-cust.squarespace.com Report
-
 **Google Hacking Resources Exploration**
 
 Interesting Findings:
