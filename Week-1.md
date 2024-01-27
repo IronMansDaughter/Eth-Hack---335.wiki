@@ -57,7 +57,7 @@ Scores:
 
 - Travel (59)
 
-**Facebook: **[Alison Lane's Facebook Profile](https://www.facebook.com/alison.m.lane.5?mibextid=LQQJ4d)
+**Facebook: [Alison Lane's Facebook Profile](https://www.facebook.com/alison.m.lane.5?mibextid=LQQJ4d)**
 
 **Social Engineering Approach:**
 
