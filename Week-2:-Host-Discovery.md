@@ -1,17 +1,14 @@
 # Method 1: Ping Script
 
-"
+Ping script to discover live hosts in the range 10.0.5.2-50
 
-#!/bin/bash
+        #!/bin/bash
 
-# Ping script to discover live hosts in the range 10.0.5.2-50
-for i in {2..50}; do
-    if response=$(ping -c 1 -W 1 10.0.5.$i | grep -oE 'from [0-9.]+' | awk '{print $2}'); then
-        echo "$response" >> sweep.txt
-    fi
-done
-
-"
+        for i in {2..50}; do
+            if response=$(ping -c 1 -W 1 10.0.5.$i | grep -oE 'from [0-9.]+' | awk '{print $2}'); then
+                echo "$response" >> sweep.txt
+            fi
+        done
 
 This script uses a loop to ping IP addresses from 10.0.5.2 to 10.0.5.50 and appends the responsive IPs to the sweep.txt file.
 
