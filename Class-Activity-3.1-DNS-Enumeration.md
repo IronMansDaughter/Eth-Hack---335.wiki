@@ -34,7 +34,10 @@ This should be the results:
 
 # Reflection
 
-             In Class Activity 3.1 on DNS Enumeration, I learned about techniques and tools for extracting information from DNS servers. First, I refined a Bash script to scan TCP port 53 across the 10.0.5.0/24 network to find DNS servers. I organized my code repository and created a script for DNS lookups based on network and server inputs. Using Nmap, I scanned for DNS servers and streamlined IP listing with simple commands. I explored Nmap's features to format outputs effectively. I also learned about zone transfers, extracting hostnames and IP addresses from resulting files. 
+             In Class Activity 3.1 on DNS Enumeration, I learned about techniques and tools for extracting information from DNS servers. First, I refined a Bash script to scan TCP port 53 across the 10.0.5.0/24 network to find DNS servers.
+ I organized my code repository and created a script for DNS lookups based on network and server inputs.
+ Using Nmap, I scanned for DNS servers and streamlined IP listing with simple commands. 
+I explored Nmap's features to format outputs effectively. I also learned about zone transfers, extracting hostnames and IP addresses from resulting files. 
 
 
 
