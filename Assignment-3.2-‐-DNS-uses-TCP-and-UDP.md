@@ -1,5 +1,7 @@
 # Nmap scan command for udp/53 and tcp/53
 
+Results:
+
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/67926d70-986a-4163-88b7-e1bcdf63029f)
 
 
