@@ -1,5 +1,5 @@
 
-# Lab 5.1: Password Guessing
+# Lab 5.1: Password Guessing Commands & Notes
 
 # Unveiling Target Details
 
