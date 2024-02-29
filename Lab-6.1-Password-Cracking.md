@@ -63,3 +63,8 @@ The results should look something like this:
 
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/0a51ef57-7eab-41cf-a806-9b5327881c50)
 
+**Deliverable 6:**
+
+Great, so for this one we are using hashcat to crack a user's password; for this I will still be targeting user "boromir", but feel free to target other individuals and adjust your command accordingly:
+
+        hashcat -m 1800 -a 0 -o boromir_cracked.txt boromir_unshadowed.txt /usr/share/wordlists/rockyou.txt
