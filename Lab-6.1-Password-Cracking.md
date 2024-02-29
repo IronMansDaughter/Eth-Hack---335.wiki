@@ -48,6 +48,6 @@ Then use the following JtR command to crack the file hashes (rockyou wordlist):
 
 The results should look something like this:
 
-<img width="840" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/55692526-1522-436c-a96d-0ec3f27054c0">
+![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/a9d63bad-a4f6-4733-8930-530f641996af)
 
 
