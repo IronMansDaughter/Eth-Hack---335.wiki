@@ -50,4 +50,16 @@ The results should look something like this:
 
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/a9d63bad-a4f6-4733-8930-530f641996af)
 
+**Deliverable 5:**
+
+Useing python we can reverse engineer the shadow entry for the user boromir by using the command below:
+
+Note: Write the command up until after sha512_crypt, press enter and continue from print: 😄  
+
+        python3 -c "from passlib.hash import sha512_crypt
+        print(sha512_crypt.hash('BoRomir2000Z',rounds=1000,salt='UvKLGar/VWtqFGCE'))"
+
+The results should look something like this:
+
+![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/0a51ef57-7eab-41cf-a806-9b5327881c50)
 
