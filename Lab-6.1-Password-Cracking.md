@@ -101,6 +101,7 @@ Note: My rockyou.txt file disappeared from the share somehow, but thankfully I h
 
 The results should now be saved to the file, "cracked.txt" and should look something like this:
 
+![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/a6adaf4c-6f66-4b6c-ae98-0ea2ca0a55c1)
 
 
 Also here's a breakdown of the command above to help you understand what we just performed: 😄 ❤️ 
