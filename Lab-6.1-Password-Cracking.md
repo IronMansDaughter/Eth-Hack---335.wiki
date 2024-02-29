@@ -1,4 +1,4 @@
-**Deliverable 1**
+# Deliverable 1: /etc/password & /etc/shadow Entries
 
 Downloaded seclists:
 
@@ -32,7 +32,7 @@ The info below just tells you a little about hash prefixs and where the salt's a
 
 The fields after the password entry can include, last password change, minimum, maximum, warn, inactive and expire.
 
-**Deliverable 2**
+# Deliverable 2: Hash Algorithm Research
 
 <img width="648" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/9d9c4b87-438e-4ca8-9833-5f29e841f04d">
 
