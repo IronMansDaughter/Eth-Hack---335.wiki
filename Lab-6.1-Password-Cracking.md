@@ -14,6 +14,28 @@ And then the last 3 entries from /etc/shadow with the command below:
 
 <img width="636" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/f20283ff-c163-4083-99ff-9cb099d3b358">
 
+The info below just tells you a little about hash prefixs and where the salt's are: 🤟 
+
+The username comes first, then password after **:**
+The format for a password in the shadow file is "$id$salt$hashed"
+Link that talks about salts and hashes > https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/
+May be rounds between $id and $salt
+$hashed ends at the :
+$salt and $hash can have /
+Below is a list of all of the different id's
+$1$ = MD5
+$2a$ = Blowfish
+$2y$ = Blowfish
+$5$ = SHA-256
+$6$ = SHA-512
+Other fields after the password entry include:
+Last password change
+Minimum
+Maximum
+Warn
+Inactive
+Expire
+
 **Deliverable 2**
 
 <img width="648" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/9d9c4b87-438e-4ca8-9833-5f29e841f04d">
@@ -65,6 +87,21 @@ The results should look something like this:
 
 **Deliverable 6:**
 
-Great, so for this one we are using hashcat to crack a user's password; for this I will still be targeting user "boromir", but feel free to target other individuals and adjust your command accordingly:
+Great, so for this one we are using hashcat to crack a user's password; for this I will still be targeting all three of the users, but feel free to target other individuals and adjust your command accordingly:
 
-        hashcat -m 1800 -a 0 -o boromir_cracked.txt boromir_unshadowed.txt /usr/share/wordlists/rockyou.txt
+Note: My rockyou.txt file disappeared from the share somehow, but thankfully I have made a copy and save it to my desktop, so that is why you see the file location change in the command below.
+
+        hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /home/champuser/Desktop/rockyou.txt
+
+The results should now be saved to the file, "cracked.txt" and should look something like this:
+
+
+Also here's a breakdown of the command above to help you understand what we just performed: 😄 ❤️ 
+
+Breakdown of the hashcat command above:
+
+-m 1800 = setting the hash type (1800 is SHA-512)
+-a 0 = setting attack mode (0 is Straight)
+-o cracked.txt = designate outfile name
+unshadowed.txt = desginate infile name
+
