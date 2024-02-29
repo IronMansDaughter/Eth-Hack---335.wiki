@@ -107,6 +107,25 @@ Below is a table of all the passwords/users we have cracked for this ethhack cla
 
 [EthHack User Password Loot - Sheet1.csv](https://github.com/IronMansDaughter/Eth-Hack---335/files/14441603/EthHack.User.Password.Loot.-.Sheet1.csv)
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Username | Password | Service
+-- | -- | --
+gandalf.grey | gandalfrockyou | SSH
+peregrin.took | 28Peregrin | SSH
+bilbo.baggins | Frodo2013 | SSH
+samwise.gamgee | Mallorn79 | SSH
+boromir | BoRomir2000Z | SSH
+galadriel | galadrielarwen111 | SSH
+samwise | RosieRosie | HTTP
+bilbo | Rivendell107 | HTTP
+pippin | adminPippin | HTTP
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 
