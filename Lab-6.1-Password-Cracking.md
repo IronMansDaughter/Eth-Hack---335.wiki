@@ -1,4 +1,4 @@
-# Deliverable 1: /etc/password & /etc/shadow Entries
+## Deliverable 1: /etc/password & /etc/shadow Entries
 
 Downloaded seclists:
 
@@ -40,19 +40,19 @@ The info below just tells you a little about hash prefixs and where the salt's a
 
 The fields after the password entry can include, last password change, minimum, maximum, warn, inactive and expire.
 
-# Deliverable 2: Hash Algorithm Research
+## Deliverable 2: Hash Algorithm Research
 
 This is the blurp I wrote for my submission but please feel free to use the hash prefix information I provided above: 😺 
 
 <img width="648" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/9d9c4b87-438e-4ca8-9833-5f29e841f04d">
 
-**Deliverable 3**
+## Deliverable 3: Galadriel's Shadow Entry
 
 The salt is underlined in red and the hash is underlined in blue. 
 
 <img width="621" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/e06f96b3-7a12-4eef-8d7d-bf045a25b26d">
 
-**Deliverable 4**
+## Deliverable 4: Using John the Ripper(JtR)
 
 Update Package List:
 
@@ -78,9 +78,9 @@ The results should look something like this:
 
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/a9d63bad-a4f6-4733-8930-530f641996af)
 
-**Deliverable 5:**
+## Deliverable 5: Reverse Engineer the Shadow File with Python
 
-Useing python we can reverse engineer the shadow entry for the user boromir by using the command below:
+Using python we can reverse engineer the shadow entry for the user boromir by using the command below:
 
 Note: Write the command up until after sha512_crypt, press enter and continue from print: 😄  
 
@@ -91,7 +91,7 @@ The results should look something like this:
 
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/0a51ef57-7eab-41cf-a806-9b5327881c50)
 
-**Deliverable 6:**
+## Deliverable 6: Cracking the Passwords using Hashcat 🐱 
 
 Great, so for this one we are using hashcat to crack a user's password; for this I will still be targeting all three of the users, but feel free to target other individuals and adjust your command accordingly:
 
@@ -100,6 +100,7 @@ Note: My rockyou.txt file disappeared from the share somehow, but thankfully I h
         hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /home/champuser/Desktop/rockyou.txt
 
 The results should now be saved to the file, "cracked.txt" and should look something like this:
+
 
 
 Also here's a breakdown of the command above to help you understand what we just performed: 😄 ❤️ 
@@ -111,7 +112,7 @@ Breakdown of the hashcat command above:
 -o cracked.txt = designate outfile name
 unshadowed.txt = desginate infile name
 
-**Deliverable 7: Hacker's Loot**
+## Deliverable 7: Hacker's Loot
 
 Below is a table of all the passwords/users we have cracked for this ethhack class so far: ✌️ 
 
@@ -131,7 +132,7 @@ samwise | RosieRosie | HTTP
 bilbo | Rivendell107 | HTTP
 pippin | adminPippin | HTTP
 
-**Reflection**
+## Reflection:
 
 The lab proceeded smoothly, and any challenges encountered were minor syntax errors easily rectified. Once the correct syntax was applied, all commands functioned as expected, allowing for the successful completion of each task. This experience highlighted the importance of attention to detail in cybersecurity practices, as even small errors can impact the effectiveness of security measures. Overall, the lab provided valuable hands-on experience in password security and cracking techniques, reinforcing the significance of meticulousness and precision in cybersecurity operations.
 
