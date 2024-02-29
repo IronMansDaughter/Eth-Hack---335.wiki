@@ -123,5 +123,10 @@ pippin | adminPippin | HTTP
 
 **Reflection**
 
+The lab proceeded smoothly, and any challenges encountered were minor syntax errors easily rectified. Once the correct syntax was applied, all commands functioned as expected, allowing for the successful completion of each task. This experience highlighted the importance of attention to detail in cybersecurity practices, as even small errors can impact the effectiveness of security measures. Overall, the lab provided valuable hands-on experience in password security and cracking techniques, reinforcing the significance of meticulousness and precision in cybersecurity operations.
+
+
+
+
 
 
