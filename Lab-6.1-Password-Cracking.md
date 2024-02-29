@@ -28,11 +28,21 @@ The info below just tells you a little about hash prefixs and where the salt's a
 
      Below is the list of hash prefix's 😉 you're welcome:
      
-![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/f381bf2f-4dab-4ecd-8fc1-8aab23132bcd)
+     $1$ = MD5
+
+     $2a$ = Blowfish
+
+     $2y$ = Blowfish
+
+     $5$ = SHA-256
+
+     $6$ = SHA-512
 
 The fields after the password entry can include, last password change, minimum, maximum, warn, inactive and expire.
 
 # Deliverable 2: Hash Algorithm Research
+
+This is the blurp I wrote for my submission but please feel free to use the hash prefix information I provided above: 😺 
 
 <img width="648" alt="image" src="https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/9d9c4b87-438e-4ca8-9833-5f29e841f04d">
 
