@@ -16,25 +16,21 @@ And then the last 3 entries from /etc/shadow with the command below:
 
 The info below just tells you a little about hash prefixs and where the salt's are: 🤟 
 
-The username comes first, then password after **:**
-The format for a password in the shadow file is "$id$salt$hashed"
-Link that talks about salts and hashes > https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/
-May be rounds between $id and $salt
-$hashed ends at the :
-$salt and $hash can have /
-Below is a list of all of the different id's
-$1$ = MD5
-$2a$ = Blowfish
-$2y$ = Blowfish
-$5$ = SHA-256
-$6$ = SHA-512
-Other fields after the password entry include:
-Last password change
-Minimum
-Maximum
-Warn
-Inactive
-Expire
+     The username comes first, then password after :
+
+     The format for a password in the shadow file is "$id$salt$hashed"
+
+     Might be rounds between $id and $salt
+
+     $hashed ends at the :
+
+     $salt and $hash can have /
+
+     Below is the list of hash prefix's 😉 you're welcome:
+     
+![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/f381bf2f-4dab-4ecd-8fc1-8aab23132bcd)
+
+The fields after the password entry can include, last password change, minimum, maximum, warn, inactive and expire.
 
 **Deliverable 2**
 
@@ -104,4 +100,13 @@ Breakdown of the hashcat command above:
 -a 0 = setting attack mode (0 is Straight)
 -o cracked.txt = designate outfile name
 unshadowed.txt = desginate infile name
+
+**Deliverable 7: Hacker's Loot**
+
+Below is a table of all the passwords/users we have cracked for this ethhack class so far: ✌️ 
+
+[EthHack User Password Loot - Sheet1.csv](https://github.com/IronMansDaughter/Eth-Hack---335/files/14441603/EthHack.User.Password.Loot.-.Sheet1.csv)
+
+
+
 
