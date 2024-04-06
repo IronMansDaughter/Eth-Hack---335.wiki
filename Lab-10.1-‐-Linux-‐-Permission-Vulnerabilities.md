@@ -59,7 +59,7 @@ Results should look like this:
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/a07bdba3-fd2b-4ab0-a9c6-875ca1f6bcac)
 
 
-Deliverable 6:
+# Deliverable 6:
 
 Create a file with nano - /etc/test.txt
 
@@ -68,7 +68,7 @@ Then the command and results in order to change permissions and find the file sh
 ![image](https://github.com/IronMansDaughter/Eth-Hack---335/assets/90567442/9b01ee33-58a6-4e8d-b4f1-ea468030c96e)
 
 
-Deliverable 7:
+# Deliverable 7:
 
 For this task we need to hunt down a world writable file has been hidden on rocky and it starts with 's'.
 
